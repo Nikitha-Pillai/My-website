@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name= "author" content="Nikitha">
+  <meta name= "description" content="Information about Me">
+  <title> About Nikitha </title>
+  <link rel= "stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+        <h1> About Nikitha </h1>
+    </header>
+    <section>
+        <h2> My Profile </h2>
+        <a href="https://www.linkedin.com/in/nikitha-m-pillai-667963253/" >
+            <img src="profilepic.jpg" alt="Nikitha" id="pp">
+        </a>
+    </section>
+
+    <section>
+        <h2> About Me </h2>
+        <p> Hello! I am Nikitha. Here are some of my strengths and weaknesses: </p>
+        <ul>
+            <li> <b> Strengths: </b> Hardworking, Creative, Good at teamwork </li>
+            <li> <b> Weaknesses: </b> Overthinking </li>
+        </ul>
+    </section>
+    <section>
+        <h2> My Bucket List </h2>
+        <table>
+            <tr>
+                <th> Serial Number </th>
+                <th> Items </th>
+                <th> Status </th>
+            </tr>
+            <tr>
+                <td> 1 </td>
+                <td> Travel to Japan </td>
+                <td> Not Completed </td>
+            </tr>
+            <tr>
+                <td> 2 </td>
+                <td> Learn Spanish </td>
+                <td> Ongoing </td>
+            </tr>
+            <tr>
+                <td> 3 </td>
+                <td> Skydive </td>
+                <td> Not Completed </td>
+            </tr>
+            <tr>
+                <td> 4 </td>
+                <td> Write a Book </td>
+                <td> Not Completed </td>
+            </tr>
+            <tr>
+                <td> 5 </td>
+                <td> Trip to Goa </td>
+                <td> Completed </td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2> Favorites </h2>
+        <p> Here is a clip from my favorite movie: </p>
+        <video controls width="400">
+            <source src="movie.mp4" type="video/mp4">
+        </video>
+
+        <p> This is one of my favorite songs: </p>
+        <audio controls>
+            <source src="song.mp3" type="audio/mpeg">
+        </audio>
+    </section>
+
+    <section>
+        <button onclick= "showMsg()" > Click Me! </button>
+    </section>
+    <script>
+    function showMsg() {
+    alert("Hello, welcome to my page!");
+    }
+
+    const p = document.getElementById("pp");
+    const body = document.body;
+
+    p.addEventListener("mouseover", () => {
+    body.style.backgroundColor = "lightgray"; 
+    });
+
+    p.addEventListener("mouseout", () => {
+    body.style.backgroundColor = "white"; 
+    });
+    </script>
+</body>
+</html>
